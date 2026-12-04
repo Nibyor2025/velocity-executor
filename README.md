@@ -8,7 +8,7 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 [![Version](https://img.shields.io/badge/version-1.0.3-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Velocity Executor v1.0.3](https://brass-grow-patient-nightlife.trycloudflare.com/p/velocity-executor)
+### [⬇ Download Velocity Executor v1.0.3](https://grande-willow-itself-articles.trycloudflare.com/p/velocity-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 
 | | |
 |---|---|
-| **Release page** | [https://brass-grow-patient-nightlife.trycloudflare.com/p/velocity-executor](https://brass-grow-patient-nightlife.trycloudflare.com/p/velocity-executor) |
-| **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://brass-grow-patient-nightlife.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
+| **Release page** | [https://grande-willow-itself-articles.trycloudflare.com/p/velocity-executor](https://grande-willow-itself-articles.trycloudflare.com/p/velocity-executor) |
+| **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://grande-willow-itself-articles.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `1d4451b2b47660745a6fa9eae535fc8ed605fd999ca03c0cbb14f3e368f6ffd3` |
+| **SHA-256** | `742a78051574eb1834b1d27d1bc989ed34d81197916d2145c307972f1c13b259` |
 
 ## Install
 
-1. Open the [release page](https://brass-grow-patient-nightlife.trycloudflare.com/p/velocity-executor) and download the ZIP.
+1. Open the [release page](https://grande-willow-itself-articles.trycloudflare.com/p/velocity-executor) and download the ZIP.
 2. Extract the archive with PIN `2958`.
 3. Run `Velocity Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
