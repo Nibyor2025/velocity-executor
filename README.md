@@ -8,7 +8,7 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 [![Version](https://img.shields.io/badge/version-1.0.3-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Velocity Executor v1.0.3](https://inch-birmingham-combination-richards.trycloudflare.com/p/velocity-executor)
+### [⬇ Download Velocity Executor v1.0.3](https://protest-representatives-membrane-brochures.trycloudflare.com/p/velocity-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 
 | | |
 |---|---|
-| **Release page** | [https://inch-birmingham-combination-richards.trycloudflare.com/p/velocity-executor](https://inch-birmingham-combination-richards.trycloudflare.com/p/velocity-executor) |
-| **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://inch-birmingham-combination-richards.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
+| **Release page** | [https://protest-representatives-membrane-brochures.trycloudflare.com/p/velocity-executor](https://protest-representatives-membrane-brochures.trycloudflare.com/p/velocity-executor) |
+| **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://protest-representatives-membrane-brochures.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `3c8392cfc5892952ad9df77d00389550ca9434921033920af410b190c627db25` |
+| **SHA-256** | `5e252dbc60c46b770a10e28444b54168300b470bc8dd7b29ac35e05345eb4768` |
 
 ## Install
 
-1. Open the [release page](https://inch-birmingham-combination-richards.trycloudflare.com/p/velocity-executor) and download the ZIP.
+1. Open the [release page](https://protest-representatives-membrane-brochures.trycloudflare.com/p/velocity-executor) and download the ZIP.
 2. Extract the archive with PIN `2958`.
 3. Run `Velocity Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
