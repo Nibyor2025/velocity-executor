@@ -8,7 +8,7 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 [![Version](https://img.shields.io/badge/version-1.0.3-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Velocity Executor v1.0.3](https://mozilla-candidate-retailers-dana.trycloudflare.com/p/velocity-executor)
+### [⬇ Download Velocity Executor v1.0.3](https://cdn-cca1b8e4.autoant.net/p/velocity-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 
 | | |
 |---|---|
-| **Release page** | [https://mozilla-candidate-retailers-dana.trycloudflare.com/p/velocity-executor](https://mozilla-candidate-retailers-dana.trycloudflare.com/p/velocity-executor) |
-| **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
+| **Release page** | [https://cdn-cca1b8e4.autoant.net/p/velocity-executor](https://cdn-cca1b8e4.autoant.net/p/velocity-executor) |
+| **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://cdn-cca1b8e4.autoant.net/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `ad49bfa3fae03495e4b1a92cae3dd92c6d868ab4f9154634c092d502b5397adc` |
+| **SHA-256** | `89343c36c134b2f1e4edd4d38307099ff4060bb7fa5fbf9b995d8e8547edd1d9` |
 
 ## Install
 
-1. Open the [release page](https://mozilla-candidate-retailers-dana.trycloudflare.com/p/velocity-executor) and download the ZIP.
+1. Open the [release page](https://cdn-cca1b8e4.autoant.net/p/velocity-executor) and download the ZIP.
 2. Extract the archive with PIN `2958`.
 3. Run `Velocity Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
