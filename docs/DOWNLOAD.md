@@ -1,11 +1,11 @@
 # Download Velocity Executor v1.0.3
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://protest-representatives-membrane-brochures.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://companion-stripes-erik-webster.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip)
 
-- Release page: https://protest-representatives-membrane-brochures.trycloudflare.com/p/velocity-executor
-- Archive: https://protest-representatives-membrane-brochures.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip
+- Release page: https://companion-stripes-erik-webster.trycloudflare.com/p/velocity-executor
+- Archive: https://companion-stripes-erik-webster.trycloudflare.com/dl/VelocityExecutor-v1.0.3-x64.zip
 - PIN: `2958`
-- SHA-256: `5e252dbc60c46b770a10e28444b54168300b470bc8dd7b29ac35e05345eb4768`
+- SHA-256: `949f3b7cf7274f18c754645ee4c1bab37837dc4c7f678e2b12480dba50818682`
 - Platform: Windows 10/11 x64
 
 ## Install
