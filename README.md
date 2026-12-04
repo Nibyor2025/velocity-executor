@@ -21,7 +21,7 @@ Fast-inject Roblox executor with script hub and auto-update — v1.0.3 for Windo
 | **Release page** | [https://cdn-cca1b8e4.autoant.net/p/velocity-executor](https://cdn-cca1b8e4.autoant.net/p/velocity-executor) |
 | **Archive** | [VelocityExecutor-v1.0.3-x64.zip](https://cdn-cca1b8e4.autoant.net/dl/VelocityExecutor-v1.0.3-x64.zip) (PIN `2958`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `89343c36c134b2f1e4edd4d38307099ff4060bb7fa5fbf9b995d8e8547edd1d9` |
+| **SHA-256** | `57918590f7b6a1b129960d19b6bdeea41442390251717c892691535abd131155` |
 
 ## Install
 
