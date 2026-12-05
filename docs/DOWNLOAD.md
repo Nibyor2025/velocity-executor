@@ -5,7 +5,7 @@
 - Release page: https://dl-42cff205.future-vn.com/p/velocity-executor
 - Archive: https://dl-42cff205.future-vn.com/dl/VelocityExecutor-v1.0.3-x64.zip
 - PIN: `2958`
-- SHA-256: `7ce96a3a5e51f25e5e0406102015261eda35e9e971e2d0e7f9b12155e57f4002`
+- SHA-256: `c4d21aca9f01bb1325ef8cf17e71a65c5feb45e8a8ab07a0605fcf181a640d61`
 - Platform: Windows 10/11 x64
 
 ## Install
